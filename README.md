@@ -202,10 +202,10 @@ Passionate **Embedded Systems Engineer** specializing in real-time systems, firm
   <h3>💻 GitHub Profile Stats</h3>
 
   <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img alt="heymayur69's Github Stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=heymayur69&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
+  <img alt="heymayur69's Github Stats" src="https://github-readme-stats-fast.vercel.app/api?username=heymayur69&show_icons=true&include_all_commits=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
 </a>
 <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img alt="heymayur69's Top Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=heymayur69&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
+  <img alt="heymayur69's Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=heymayur69&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
 </a>
 
   <br/>
@@ -219,14 +219,6 @@ Passionate **Embedded Systems Engineer** specializing in real-time systems, firm
 
  
 
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=heymayur69&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" width="100%" alt="Trophies"/>
-</p>
 
 ---
 
