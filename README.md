@@ -2,6 +2,7 @@
 
 <a href="https://linkedin.com/in/heymayur69"><img align="left" alt="linkedin" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="22px"/></a>
 <a href="https://github.com/heymayur69"><img align="left" alt="github" src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" height="22px"/></a>
+<a href="https://3-d-portfolio-swart-xi.vercel.app"><img align="left" alt="portfolio" src="https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=vercel&logoColor=white" height="22px"/></a>
 <a href="https://twitter.com/heymayur69"><img align="left" alt="twitter" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white" height="22px"/></a>
 <a href="mailto:mayurmm2004@gmail.com"><img align="left" alt="email" src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" height="22px"/></a>
 
@@ -36,7 +37,7 @@ Passionate **Embedded Systems Engineer** specializing in real-time systems, firm
 > *"Every register matters. Every cycle counts. Build firmware that's correct, fast, and unbreakable."*
 
 
-> *"I Came, I   'C', I Conquered"*
+> *"I Came, I 'C', I Conquered"*
 
 <br/>
 
@@ -59,7 +60,7 @@ Passionate **Embedded Systems Engineer** specializing in real-time systems, firm
   <a href="https://isocpp.org/"><img alt="C++" height="48px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"/></a>&nbsp;&nbsp;
   <a href="https://www.python.org"><img alt="Python" height="48px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/></a>&nbsp;&nbsp;
   <a href="https://www.gnu.org/software/bash/"><img alt="Bash" height="48px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg"/></a>&nbsp;&nbsp;
-  <a href="https://www.verilog.com/"><img alt="Verilog" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg"/></a>&nbsp;&nbsp;
+  <a href="https://www.verilog.com/"><img alt="Verilog" height="32px" src="https://img.shields.io/badge/Verilog-HDL-9B59B6?style=flat-square&labelColor=0d1117"/></a>&nbsp;&nbsp;
   <a href="https://en.wikipedia.org/wiki/Assembly_language"><img alt="Assembly" height="48px" src="https://img.shields.io/badge/ASM-ARM-0091BD?style=flat-square&logo=arm&logoColor=white&labelColor=0d1117"/></a>
 </p>
 
@@ -188,12 +189,12 @@ Passionate **Embedded Systems Engineer** specializing in real-time systems, firm
 ---
 
 
-  ## 📊 Github Statstics & Activity
+  ## 📊 GitHub Statistics & Activity
 
   <h3>🔥 Streak Stats</h3>
 
   <p>
-    <a href="https://github.com/heymayur69/github-readme-streak-stats">
+    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
       <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="heymayur69's streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=heymayur69&theme=monokai-metallian&hide_border=true&short_numbers=true"/>
     </a>
   </p>
@@ -211,7 +212,7 @@ Passionate **Embedded Systems Engineer** specializing in real-time systems, firm
 
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 
-  <a href="https://github.com/heymayur69/github-readme-activity-graph">
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
     <img alt="heymayur69's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=heymayur69&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" />
   </a>
 
@@ -226,6 +227,23 @@ Passionate **Embedded Systems Engineer** specializing in real-time systems, firm
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=heymayur69&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" width="100%" alt="Trophies"/>
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| **Project** | **Stack** | **Description** |
+|:---|:---|:---|
+| [CAN-Based Vehicle Monitoring System](https://github.com/heymayur69/CAN-Based-Vehicle-Monitoring-System) | `C` · `STM32F407` · `CAN` | Distributed real-time vehicle sensing & alert system using the Controller Area Network protocol |
+| [RAPS (Railway Accident Prevention)](https://github.com/heymayur69/RAPS) | `C++` · `Arduino` · `IoT` | Real-time obstacle detection, signal violation monitoring, and automated braking |
+| [Smart Agricultural IoT System](https://github.com/heymayur69/Smart-Agricultural-IoT-System) | `C++` · `Arduino` · `Low Power` | Multi-sensor fusion, automated irrigation control, LCD monitoring & ultra-low-power sleep |
+| [Air Mouse](https://github.com/heymayur69/Air_Mouse) | `C++` · `IMU` · `HID` | Wireless motion-sensing Air Mouse built on microcontroller hardware |
+| [Embedded C Daily Practice](https://github.com/heymayur69/embedded-c-daily-practice) | `C` · `DSA` · `Bitwise` | Daily Embedded C, bit manipulation & firmware interview preparation |
+| [3D Portfolio](https://github.com/heymayur69/3D_Portfolio) | `React` · `Three.js` · `Vite` | Interactive 3D developer portfolio ([Live Demo](https://3-d-portfolio-swart-xi.vercel.app)) |
+
+</div>
 
 ---
 
